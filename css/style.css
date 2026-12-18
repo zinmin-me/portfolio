@@ -354,3 +354,11 @@ a.c-card:hover { border-color: var(--orange); transform: translateY(-4px); }
 .edu-badge { display: inline-flex; align-items: center; gap: .4rem; font-size: .82rem; font-weight: 600; color: #111; background: linear-gradient(135deg, var(--orange), var(--orange-2)); padding: .35rem .8rem; border-radius: 999px; }
 @media (max-width: 920px) { .nav a[href="#education"] { display: block; } }
 @media (max-width: 760px) { .edu-grid { grid-template-columns: 1fr; } .sub-head { margin-top: 3.5rem; } }
+
+/* Align bottoms: service counts and education badges */
+.service { display: flex; flex-direction: column; }
+.service p { flex: 1; }
+.service .count { margin-top: auto; }
+.edu-card { display: flex; flex-direction: column; align-items: flex-start; }
+.edu-note { flex: 1; }
+.edu-badge { margin-top: auto; }
