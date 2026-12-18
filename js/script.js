@@ -67,7 +67,7 @@ ScrollReveal().reveal('.career-box h4', { origin: 'right' });
 
 /*============== typed js   ===============*/
 const typed = new Typed('.multiple-text', {
-    strings: ['Full-Stack Developer', 'Web Developer', 'Full-Stack .Net Developer'],
+    strings: ['Senior Full Stack Developer', 'React & NestJS Developer', '.NET Developer', 'Laravel Developer'],
     typeSpeed: 100,
     backSpeed: 100,
     backDelay: 1000,

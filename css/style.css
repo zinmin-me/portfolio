@@ -1796,3 +1796,9 @@ span {
         margin-top: 2rem;
     }
 }
+.nest { background: #E0234E; }
+.nest span { border: 2px solid #E0234E; color: var(--text-color); }
+.docker { background: #2496ED; }
+.docker span { border: 2px solid #2496ED; color: var(--text-color); }
+.ai { background: #10A37F; }
+.ai span { border: 2px solid #10A37F; color: var(--text-color); }
