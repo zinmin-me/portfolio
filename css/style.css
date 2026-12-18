@@ -388,3 +388,5 @@ a.c-card:hover { border-color: var(--orange); transform: translateY(-4px); }
 .project:hover .code-thumb .thumb-bg { filter: blur(1.5px); transform: scale(1.08); }
 .project[data-cat="client"] .thumb img { filter: blur(2px); transform: scale(1.04); transition: transform .7s var(--ease), filter .5s; }
 .project[data-cat="client"]:hover .thumb img { filter: blur(1px); transform: scale(1.08); }
+.project[data-cat="client"] .project-body h3 { padding-right: 0; }
+.client-thumb .thumb-bg { opacity: .55; }
