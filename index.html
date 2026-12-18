@@ -14,7 +14,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=2026-12-18">
+  <script>document.documentElement.className+=" js"</script>
+  <link rel="stylesheet" href="css/style.css?v=2026-12-18b">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NNZ4Q9YTKM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -38,9 +39,9 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" data-spotlight>
       <div class="hero-text">
-        <h1 class="hero-name"><span>Zin</span> <span>Min</span> <span>Oo</span></h1>
+        <h1 class="hero-name" aria-label="Zin Min Oo"><span class="w" aria-hidden="true"><span class="ch" style="--i:0">Z</span><span class="ch" style="--i:1">i</span><span class="ch" style="--i:2">n</span></span> <span class="w" aria-hidden="true"><span class="ch" style="--i:3">M</span><span class="ch" style="--i:4">i</span><span class="ch" style="--i:5">n</span></span> <span class="w" aria-hidden="true"><span class="ch" style="--i:6">O</span><span class="ch" style="--i:7">o</span></span></h1>
         <p class="hero-role">Senior Full Stack Developer in Bangkok. Six years of shipping ERP systems, e-commerce platforms and learning products — from the database schema to the deploy pipeline.</p>
         <div class="hero-actions">
           <a class="btn btn-solid" href="mailto:zinmin.dev@gmail.com">Email me</a>
@@ -52,19 +53,26 @@
           <li><span class="status">Open to senior and full stack roles</span></li>
         </ul>
       </div>
-      <figure class="hero-photo">
+      <figure class="hero-photo reveal-photo">
         <img src="images/zin-portrait.jpg" width="1000" height="1250" alt="Portrait of Zin Min Oo in a white shirt, sitting against a lit wall and looking up">
       </figure>
     </section>
 
-    <section class="block about" aria-labelledby="about-h">
+    <div class="marquee" aria-label="Core stack">
+      <div class="marquee-track">
+        <ul aria-hidden="false"><li>Next.js</li><li>React</li><li>NestJS</li><li>.NET Core</li><li>Laravel</li><li>PostgreSQL</li><li>SQL Server</li><li>Docker</li><li>Azure</li><li>Flutter</li><li>TypeScript</li><li>C#</li></ul>
+        <ul aria-hidden="true"><li>Next.js</li><li>React</li><li>NestJS</li><li>.NET Core</li><li>Laravel</li><li>PostgreSQL</li><li>SQL Server</li><li>Docker</li><li>Azure</li><li>Flutter</li><li>TypeScript</li><li>C#</li></ul>
+      </div>
+    </div>
+
+    <section class="block reveal about" aria-labelledby="about-h">
       <h2 id="about-h">About</h2>
       <div class="about-body">
         <p class="lede">I design and build the whole application: REST APIs, data models, front ends and the infrastructure they run on.</p>
         <p>Most recently I led the architecture of a full ERP system at CJT Industry in Bangkok — inventory, orders, production, purchasing and finance — on React, NestJS and PostgreSQL, deployed with Docker on Azure. Before that I spent four years at Asia Brightway IT in Mandalay, where I went from full stack developer to project leader of a five-person team.</p>
         <p>I work daily with AI-assisted tooling — Claude Code, Cursor and GitHub Copilot — for faster development, review and refactoring, and I mentor junior developers through code reviews and sprint planning.</p>
         <dl class="facts">
-          <div><dt>Experience</dt><dd>6+ years</dd></div>
+          <div><dt>Experience</dt><dd><span data-count="6">6</span>+ years</dd></div>
           <div><dt>Based in</dt><dd>Bangkok, Thailand</dd></div>
           <div><dt>Degree</dt><dd>BSc (Hons) IT, First Class</dd></div>
           <div><dt>Languages</dt><dd>Myanmar, English</dd></div>
@@ -72,9 +80,9 @@
       </div>
     </section>
 
-    <section class="block" id="work" aria-labelledby="work-h">
+    <section class="block reveal" id="work" aria-labelledby="work-h">
       <h2 id="work-h">Experience</h2>
-      <ol class="timeline">
+      <ol class="timeline" data-progress>
         <li>
           <p class="when">Sep 2024 – Sep 2025</p>
           <div>
@@ -111,16 +119,16 @@
       </ol>
     </section>
 
-    <section class="block" id="projects" aria-labelledby="projects-h">
+    <section class="block reveal" id="projects" aria-labelledby="projects-h">
       <h2 id="projects-h">Projects</h2>
       <ul class="projects">
         <li>
-          <h3><a href="https://github.com/zinmin-me/nexus_lms">LMS</a></h3>
+          <h3><a href="https://github.com/zinmin-me/nexus_lms">LMS<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></h3>
           <p>Learning management system with courses, ratings, real-time features and large video uploads, built to take an AI learning assistant later.</p>
           <p class="stack">Next.js, NestJS, PostgreSQL, TypeORM, Socket.io, Nginx</p>
         </li>
         <li>
-          <h3><a href="https://github.com/zinmin-me/trading-journal">Trading Journal</a></h3>
+          <h3><a href="https://github.com/zinmin-me/trading-journal">Trading Journal<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></h3>
           <p>Records trades and executions, then analyses P&amp;L, R-multiples, setups and trading psychology. Includes CSV import and private chart uploads.</p>
           <p class="stack">Next.js 16, React 19, NestJS 11, PostgreSQL 17, Cloudflare R2, Docker</p>
         </li>
@@ -130,12 +138,12 @@
           <p class="stack">React, NestJS, PostgreSQL, Docker, Azure</p>
         </li>
         <li>
-          <h3><a href="https://github.com/zinmin-me/notes-app">Notes App</a></h3>
+          <h3><a href="https://github.com/zinmin-me/notes-app">Notes App<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></h3>
           <p>Notes system with JWT and rotating refresh tokens, role-based access, server-side search and paging, built on Clean Architecture.</p>
           <p class="stack">Vue 3, Pinia, Tailwind, ASP.NET Core 8, Dapper</p>
         </li>
         <li>
-          <h3><a href="https://github.com/zinmin-me/price_action_bot-main">Price Action Bot</a></h3>
+          <h3><a href="https://github.com/zinmin-me/price_action_bot-main">Price Action Bot<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></h3>
           <p>Multi-user MetaTrader 5 trading bot controlled from Telegram, with pluggable strategies and AI analysis.</p>
           <p class="stack">Python, MT5 API, Telegram Bot API</p>
         </li>
@@ -152,7 +160,7 @@
       </ul>
     </section>
 
-    <section class="block" aria-labelledby="clients-h">
+    <section class="block reveal" aria-labelledby="clients-h">
       <h2 id="clients-h">Client sites</h2>
       <p class="section-note">Built at Asia Brightway IT, 2020–2023.</p>
       <ul class="clients">
@@ -165,7 +173,7 @@
       </ul>
     </section>
 
-    <section class="block" id="skills" aria-labelledby="skills-h">
+    <section class="block reveal" id="skills" aria-labelledby="skills-h">
       <h2 id="skills-h">Skills</h2>
       <dl class="skills">
         <div><dt>Languages</dt><dd>C#, TypeScript, JavaScript, PHP, Python, SQL</dd></div>
@@ -178,9 +186,9 @@
       </dl>
     </section>
 
-    <section class="block" aria-labelledby="edu-h">
+    <section class="block reveal" aria-labelledby="edu-h">
       <h2 id="edu-h">Education</h2>
-      <ol class="timeline">
+      <ol class="timeline" data-progress>
         <li>
           <p class="when">2019 – 2020</p>
           <div>
@@ -197,7 +205,7 @@
       </ol>
     </section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-h">
+    <section class="contact reveal" id="contact" aria-labelledby="contact-h">
       <div class="contact-intro">
         <h2 id="contact-h">Let's talk</h2>
         <p>Hiring for a full stack or senior role? Send a message or email me directly.</p>
@@ -229,6 +237,7 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script src="js/script.js?v=2026-12-18"></script>
+  <script src="js/script.js?v=2026-12-18b"></script>
+  <script src="js/motion.js?v=2026-12-18b"></script>
 </body>
 </html>
