@@ -183,8 +183,8 @@ $('.testimonials-container').owlCarousel({
 
 //     Email.send({
 //         Host: "smtp.elasticemail.com",
-//         Username: "zmin9720@gmail.com",
-//         Password: "jsvcxojpcvcwqspu",
+//         Username: "",
+//         Password: "",
 //         To: 'zinminzmo96@gmail.com',
 //         From: email,
 //         Subject: subject,
