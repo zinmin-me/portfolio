@@ -377,3 +377,10 @@ a.c-card:hover { border-color: var(--orange); transform: translateY(-4px); }
 .contact-inner .c-card span { overflow-wrap: normal; white-space: nowrap; }
 @media (max-width: 920px) { .contact-inner .contact-cards { grid-template-columns: repeat(2, 1fr); } .contact-inner .c-card span { white-space: normal; overflow-wrap: anywhere; } }
 @media (max-width: 600px) { .contact-inner .contact-cards { grid-template-columns: 1fr; } }
+
+/* Product thumbnails: app mockup underneath, icon + name on top */
+.code-thumb .thumb-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top left; z-index: -2; opacity: .6; transition: transform .7s var(--ease), opacity .5s; }
+.code-thumb::before { z-index: -1; background-image: none; background: radial-gradient(circle at 50% 50%, rgba(10,11,15,.78) 0%, rgba(10,11,15,.35) 55%, rgba(10,11,15,.15) 100%); }
+.code-thumb i, .code-thumb span { text-shadow: 0 2px 14px rgba(0,0,0,.7); }
+.code-thumb i { filter: drop-shadow(0 4px 12px rgba(0,0,0,.6)); }
+.project:hover .code-thumb .thumb-bg { transform: scale(1.06); opacity: .75; }
