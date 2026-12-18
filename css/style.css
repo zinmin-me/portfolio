@@ -390,3 +390,10 @@ a.c-card:hover { border-color: var(--orange); transform: translateY(-4px); }
 .project[data-cat="client"]:hover .thumb img { filter: blur(1px); transform: scale(1.08); }
 .project[data-cat="client"] .project-body h3 { padding-right: 0; }
 .client-thumb .thumb-bg { opacity: .55; }
+
+/* Skills: icon grid matches the progress-bar column height */
+.skills-grid { align-items: stretch; }
+.skills-grid > div:first-child .bars > .bar-row:last-child { margin-bottom: 0; }
+.tech-grid { grid-auto-rows: 1fr; height: 100%; }
+.tech { align-content: center; }
+@media (max-width: 920px) { .tech-grid { height: auto; grid-auto-rows: auto; } }
