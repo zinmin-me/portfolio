@@ -30,20 +30,16 @@
     });
   });
 
-  // Active nav link
-  var links = {};
-  $$('#nav a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-  if ('IntersectionObserver' in window) {
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting && links[e.target.id]) {
-          $$('#nav a').forEach(function (a) { a.classList.remove('active'); });
-          links[e.target.id].classList.add('active');
-        }
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    $$('main section[id]').forEach(function (s) { spy.observe(s); });
+  // Active nav link (scroll position, so nested #education works)
+  var navLinks = $$('#nav a');
+  var targets = navLinks.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  function spy() {
+    var mid = window.innerHeight * 0.45, current = 0;
+    targets.forEach(function (t, k) { if (t && t.getBoundingClientRect().top <= mid) current = k; });
+    navLinks.forEach(function (a, k) { a.classList.toggle('active', k === current); });
   }
+  window.addEventListener('scroll', function () { requestAnimationFrame(spy); }, { passive: true });
+  spy();
 
   // Typed roles
   var roles = ['Senior Full Stack Developer', 'React & NestJS Developer', '.NET Core Developer', 'Laravel Developer', 'Software Architect'];
@@ -65,7 +61,7 @@
   }
 
   // Scroll reveal with stagger inside grids
-  $$('.cards-4, .project-grid, .tech-grid, .timeline, .stats').forEach(function (g) {
+  $$('.cards-4, .project-grid, .tech-grid, .timeline, .stats, .edu-grid').forEach(function (g) {
     $$('.reveal', g).forEach(function (el, k) { el.style.setProperty('--rd', (k % 6) * 0.08 + 's'); });
   });
   var reveals = $$('.reveal');

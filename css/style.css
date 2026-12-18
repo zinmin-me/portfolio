@@ -337,3 +337,20 @@ a.c-card:hover { border-color: var(--orange); transform: translateY(-4px); }
   .bar i { width: var(--w); }
   html { scroll-behavior: auto; }
 }
+
+/* Education */
+.sub-head { margin-top: 5rem; }
+.edu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
+.edu-card { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 1.8rem; overflow: hidden; transition: transform .35s var(--ease), border-color .35s, box-shadow .35s; }
+.edu-card::after { content: ""; position: absolute; inset: auto 0 0; height: 3px; background: linear-gradient(90deg, var(--orange), var(--orange-2)); transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease); }
+.edu-card:hover { transform: translateY(-8px); border-color: rgba(255,138,31,.45); box-shadow: 0 24px 50px -24px var(--orange-glow); }
+.edu-card:hover::after { transform: scaleX(1); }
+.edu-icon { position: absolute; top: 1.5rem; right: 1.5rem; width: 54px; height: 54px; display: grid; place-items: center; border-radius: 14px; font-size: 1.8rem; color: var(--orange); background: rgba(255,138,31,.1); border: 1px solid rgba(255,138,31,.25); transition: transform .4s var(--ease); }
+.edu-card:hover .edu-icon { transform: rotate(-8deg) scale(1.08); }
+.edu-card h3 { font-size: 1.2rem; margin: .3rem 4rem .5rem 0; line-height: 1.35; }
+.edu-card .tl-org { color: var(--text); }
+.edu-card .tl-org i { color: var(--orange); }
+.edu-note { font-size: .9rem; margin-bottom: 1.1rem; }
+.edu-badge { display: inline-flex; align-items: center; gap: .4rem; font-size: .82rem; font-weight: 600; color: #111; background: linear-gradient(135deg, var(--orange), var(--orange-2)); padding: .35rem .8rem; border-radius: 999px; }
+@media (max-width: 920px) { .nav a[href="#education"] { display: block; } }
+@media (max-width: 760px) { .edu-grid { grid-template-columns: 1fr; } .sub-head { margin-top: 3.5rem; } }
