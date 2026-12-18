@@ -15,7 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
-  <link rel="stylesheet" href="css/style.css?v=20261218f">
+  <link rel="stylesheet" href="css/style.css?v=20261218g">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NNZ4Q9YTKM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -425,11 +425,15 @@
     </section>
 
     <section class="section contact" id="contact">
-      <div class="container contact-grid">
-        <div class="reveal">
+      <div class="container contact-wrap">
+        <div class="contact-inner reveal">
           <p class="eyebrow">Get in touch</p>
           <h2 class="title">Let's Build Something<br>Amazing Together</h2>
-          <p>Hiring for a senior or full stack role, or have a project in mind? Send me a message — I usually reply within 24 hours.</p>
+          <p>Hiring for a senior or full stack role, or have a project in mind? Email me — I usually reply within 24 hours.</p>
+          <div class="contact-actions">
+            <a href="mailto:zinmin.dev@gmail.com" class="btn btn-primary">Email me <i class='bx bx-envelope'></i></a>
+            <a href="cv/Zin-Min-Oo-Resume.pdf" download class="btn btn-outline">Download resume <i class='bx bx-download'></i></a>
+          </div>
           <div class="contact-cards">
             <a class="c-card" href="mailto:zinmin.dev@gmail.com"><i class='bx bx-envelope'></i><span><small>Email</small>zinmin.dev@gmail.com</span></a>
             <a class="c-card" href="https://www.linkedin.com/in/z-m-o" target="_blank" rel="noopener"><i class='bx bxl-linkedin'></i><span><small>LinkedIn</small>in/z-m-o</span></a>
@@ -437,19 +441,6 @@
             <div class="c-card"><i class='bx bx-time-five'></i><span><small>Response time</small>Within 24 hours</span></div>
           </div>
         </div>
-        <form class="form reveal" id="form" novalidate>
-          <div class="form-row">
-            <label><span>Your name</span><input id="fullName" type="text" autocomplete="name" required></label>
-            <label><span>Your email</span><input id="email" type="email" autocomplete="email" required></label>
-          </div>
-          <div class="form-row">
-            <label><span>Company or role <em>(optional)</em></span><input id="subject" type="text"></label>
-            <label><span>Phone <em>(optional)</em></span><input id="phoneNumber" type="tel" autocomplete="tel"></label>
-          </div>
-          <label><span>Message</span><textarea id="message" rows="5" required></textarea></label>
-          <button type="submit" class="btn btn-primary" id="sendBtn">Send message <i class='bx bx-send'></i></button>
-          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-        </form>
       </div>
     </section>
   </main>
@@ -485,7 +476,6 @@
 
   <a href="#home" class="to-top" id="toTop" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
 
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script src="js/main.js?v=20261218e"></script>
+  <script src="js/main.js?v=20261218g"></script>
 </body>
 </html>

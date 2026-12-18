@@ -149,26 +149,4 @@
     });
   }
 
-  // Contact form (EmailJS)
-  var form = $('#form'), status = $('#formStatus'), sendBtn = $('#sendBtn');
-  if (window.emailjs) emailjs.init({ publicKey: 'MnmMckvx8B2kZgjPA' });
-  function say(msg, cls) { status.textContent = msg; status.className = 'form-status ' + (cls || ''); }
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var name = $('#fullName').value.trim(), email = $('#email').value.trim(), msg = $('#message').value.trim();
-    if (!name || !email || !msg) return say('Please add your name, email and a message.', 'err');
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return say('That email address looks incomplete — please check it.', 'err');
-    if (!window.emailjs) return say('The form could not load. Please email zinmin.dev@gmail.com instead.', 'err');
-    sendBtn.disabled = true; say('Sending…');
-    emailjs.send('service_23frybi', 'template_ztvio4u', {
-      fullName: name, email: email,
-      phoneNumber: $('#phoneNumber').value.trim(),
-      subject: $('#subject').value.trim() || 'Portfolio enquiry',
-      message: msg
-    }).then(function () {
-      form.reset(); say('Message sent — thank you! I will reply to ' + email + ' soon.', 'ok');
-    }, function () {
-      say('The message did not send. Please email zinmin.dev@gmail.com instead.', 'err');
-    }).finally(function () { sendBtn.disabled = false; });
-  });
 })();
