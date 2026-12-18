@@ -384,3 +384,5 @@ a.c-card:hover { border-color: var(--orange); transform: translateY(-4px); }
 .code-thumb i, .code-thumb span { text-shadow: 0 2px 14px rgba(0,0,0,.7); }
 .code-thumb i { filter: drop-shadow(0 4px 12px rgba(0,0,0,.6)); }
 .project:hover .code-thumb .thumb-bg { transform: scale(1.06); opacity: .75; }
+.code-thumb .thumb-bg { filter: blur(2.5px); transform: scale(1.04); }
+.project:hover .code-thumb .thumb-bg { filter: blur(1.5px); transform: scale(1.08); }
